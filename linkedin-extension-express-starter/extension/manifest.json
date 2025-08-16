@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "LinkedIn Scraper Queue",
+  "version": "1.0.0",
+  "description": "Opens LinkedIn profiles one-by-one, scrapes data, and posts to a local API.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LinkedIn Scraper"
+  },
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.linkedin.com/*",
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
